@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zazà Italian Café | عن الكافيه</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-flex">
+      <h1 class="brand-name">عن Zazà Italian Café</h1>
+      <nav aria-label="القائمة الرئيسية">
+        <ul class="nav-list">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="about.html" class="active">عن الكافيه</a></li>
+          <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <section class="about-intro">
+      <h2>قصتنا وهويتنا</h2>
+      <p>يستلهم كافيه <strong>Zazà</strong> روحه من المقاهي الإيطالية العريقة، حيث الاهتمام بأدق التفاصيل بدءاً من تحضير القهوة والجيلاتو وحتى اختيار الفناجين الفنية والأثاث الكلاسيكي الذي يمنح الزائر تجربة هادئة ومميزة.</p>
+      <img src="2.jpeg" alt="شعار Zazà الذهبي المنحوت على خلفية خشبية دافئة" class="responsive-img featured-banner">
+    </section>
+
+    <section class="about-details">
+      <h2>أبرز ما ننفرد به</h2>
+      <ul class="feature-list">
+        <li>هوية بصرية مستوحاة من المقاهي الإيطالية التقليدية بلمسة فنية.</li>
+        <li>فناجين إسبريسو مرسومة بتصاميم فنية خاصة تضفي طابعاً فريداً للتقديم.</li>
+        <li>صالات جلوس متنوعة تجمع بين الطابع الكلاسيكي والقطع التراثية مثل الجرامافون.</li>
+      </ul>
+    </section>
+
+    <!-- معرض صور تفاعلي صغير مدعوم بـ JavaScript -->
+    <section class="gallery-section">
+      <h2>لقطات من داخل وخارج الكافيه</h2>
+      <p>اضغط على أي صورة مصغرة لعرضها بحجم أكبر:</p>
+
+      <div class="gallery-viewer">
+        <img id="main-gallery-img" src="8.jpeg" alt="مدخل Zazà Italian Café مع المظلة الخضراء والفوانيس" class="responsive-img">
+        <p id="gallery-caption" class="gallery-caption">مدخل Zazà Italian Café مع المظلة الخضراء والفوانيس الكلاسيكية</p>
+      </div>
+
+      <div class="thumbnail-row">
+        <button type="button" class="thumb-btn active-thumb" data-src="8.jpeg" data-caption="مدخل Zazà Italian Café مع المظلة الخضراء والفوانيس الكلاسيكية">
+          <img src="8.jpeg" alt="مصغرة مدخل الكافيه">
+        </button>
+        <button type="button" class="thumb-btn" data-src="9.jpeg" data-caption="ركن الجرامافون واللوحات الفنية والساعة الكلاسيكية">
+          <img src="9.jpeg" alt="مصغرة ركن الجرامافون">
+        </button>
+        <button type="button" class="thumb-btn" data-src="photo10.jpeg" data-caption="تشكيلة فناجين الإسبريسو الفنية الخاصة بالكافيه">
+          <img src="photo10.jpeg" alt="مصغرة فناجين الإسبريسو">
+        </button>
+        <button type="button" class="thumb-btn" data-src="3.jpeg" data-caption="الصالة الرئيسية بالأثاث الكلاسيكي والجدران الخشبية">
+          <img src="3.jpeg" alt="مصغرة الصالة الكلاسيكية">
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Zazà Italian Café — حساب الإنستغرام: @zazagelato.iraq</p>
+      <p>&copy; 2026 Zazà Italian Café - جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

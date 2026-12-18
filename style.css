@@ -1,0 +1,340 @@
+/* متغيرات الهوية البصرية لكافيه Zazà */
+:root {
+  --bg-page: #faf7f2;
+  --bg-surface: #ffffff;
+  --olive-dark: #2d472c;
+  --olive-mid: #4e6e48;
+  --wood-brown: #5c3324;
+  --gold-accent: #c59b5f;
+  --text-main: #231f20;
+  --text-muted: #524a47;
+  --border-color: #dfd6c9;
+  --success-bg: #dcfce7;
+  --success-text: #166534;
+  --error-bg: #fee2e2;
+  --error-text: #991b1b;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.7;
+}
+
+/* حاوية متجاوبة تدعم 360px للجوال و 1200px لسطح المكتب */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+/* الهيدر */
+.site-header {
+  background-color: var(--olive-dark);
+  color: #ffffff;
+  padding-block: 16px;
+  border-bottom: 4px solid var(--gold-accent);
+}
+
+.header-flex {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-name {
+  margin: 0;
+  font-size: 1.55rem;
+  letter-spacing: 0.5px;
+}
+
+.nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.nav-list a {
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.nav-list a:hover,
+.nav-list a:focus-visible,
+.nav-list a.active {
+  background-color: var(--wood-brown);
+  color: #ffffff;
+}
+
+/* قسم الواجهة الرئيسية Hero */
+.hero {
+  background-color: #efe8dc;
+  padding-block: 36px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: center;
+}
+
+.hero-text h2 {
+  margin-top: 0;
+  font-size: 1.7rem;
+  color: var(--wood-brown);
+}
+
+.hero-text p {
+  color: var(--text-muted);
+}
+
+/* الأزرار */
+.btn-primary {
+  display: inline-block;
+  margin-top: 10px;
+  background-color: var(--wood-brown);
+  color: #ffffff;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background-color: var(--olive-dark);
+}
+
+/* الصور المرنة */
+.responsive-img {
+  display: block;
+  width: 100%;
+  max-height: 460px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid var(--border-color);
+}
+
+.featured-banner {
+  margin-top: 16px;
+  max-height: 380px;
+}
+
+/* قسم البطاقات */
+.services,
+.page-content {
+  padding-block: 36px;
+}
+
+.services h2,
+.page-content h2 {
+  color: var(--wood-brown);
+  margin-top: 0;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.card-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  margin-top: 0;
+  color: var(--olive-dark);
+}
+
+/* قائمة المميزات */
+.about-details,
+.gallery-section,
+.contact-info,
+.contact-form-section {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 20px;
+  margin-top: 24px;
+}
+
+.about-intro {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.feature-list {
+  padding-right: 20px;
+  margin-bottom: 0;
+}
+
+.feature-list li {
+  margin-bottom: 8px;
+}
+
+/* معرض الصور المصغر في صفحة About */
+.gallery-viewer {
+  margin-top: 14px;
+  text-align: center;
+}
+
+.gallery-caption {
+  margin-top: 10px;
+  font-weight: 600;
+  color: var(--wood-brown);
+}
+
+.thumbnail-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.thumb-btn {
+  padding: 4px;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+
+.thumb-btn img {
+  display: block;
+  width: 100%;
+  height: 85px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.thumb-btn.active-thumb,
+.thumb-btn:hover {
+  border-color: var(--wood-brown);
+}
+
+/* نموذج التواصل */
+.contact-info a {
+  color: var(--wood-brown);
+  font-weight: 600;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+  color: var(--text-main);
+  background-color: #ffffff;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: 2px solid var(--olive-dark);
+  outline-offset: 1px;
+}
+
+/* رسائل التنبيه للنموذج */
+.feedback-msg {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  display: none;
+}
+
+.feedback-msg.error {
+  display: block;
+  background-color: var(--error-bg);
+  color: var(--error-text);
+}
+
+.feedback-msg.success {
+  display: block;
+  background-color: var(--success-bg);
+  color: var(--success-text);
+}
+
+/* الفوتر */
+.site-footer {
+  background-color: var(--olive-dark);
+  color: #ffffff;
+  text-align: center;
+  padding-block: 20px;
+  margin-top: 32px;
+  font-size: 0.95rem;
+}
+
+/* Media Query للشاشات المتوسطة والكبيرة (768px فما فوق وصولاً إلى 1200px+) */
+@media (min-width: 768px) {
+  .header-flex {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+
+  .hero-text h2 {
+    font-size: 2.15rem;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .thumbnail-row {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
